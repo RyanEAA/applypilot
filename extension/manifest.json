@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"ApplyPilot","version":"0.1.0","description":"Capture a selected job, prepare a tailored resume, and review safe autofill.","permissions":["activeTab","scripting","storage"],"host_permissions":["http://127.0.0.1:8765/*"],"action":{"default_popup":"popup.html"},"options_page":"options.html"}

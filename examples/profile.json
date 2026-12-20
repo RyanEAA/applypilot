@@ -1,0 +1,11 @@
+{
+  "name": "Example Candidate",
+  "contact": {"first_name":"Example","last_name":"Candidate","email":"candidate@example.com","github":"https://github.com/example"},
+  "education": ["Example University — Computer Science, expected graduation 2028"],
+  "skills": ["Python","PyTorch","C++"],
+  "facts": [
+    {"id":"ml","title":"Neural network research","category":"Research","bullets":["Implemented supervised learning experiments in PyTorch."],"tags":["machine learning","research","PyTorch"],"source":"Example only: replace with a real verified resume or README","verified":true},
+    {"id":"systems","title":"Model infrastructure","category":"Projects","bullets":["Measured inference performance in a model deployment prototype."],"tags":["inference","systems","optimization"],"source":"Example only: replace with a real verified resume or README","verified":true},
+    {"id":"unverified","title":"Unverified claim","category":"Projects","bullets":["This must never appear on a resume."],"tags":["AI"],"source":"Example unverified fact","verified":false}
+  ]
+}

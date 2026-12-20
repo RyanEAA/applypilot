@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ApplyPilot settings</title><link rel="stylesheet" href="style.css"></head><body class="dashboard">
+<header><h1>ApplyPilot <span class="muted">Settings</span></h1></header>
+<section><h2>Connect to your Mac</h2><p>Run the local service, then paste its pairing token. The token stays in Chrome's local extension storage.</p><label for="token">Pairing token</label><input id="token" type="password" autocomplete="off"><button id="pair">Pair and test connection</button></section>
+<section><h2>Verified career profile</h2><p>Import structured JSON. Resume claims marked verified are eligible for selection. Only mark facts you personally checked. Contact, education and skills are treated as user-verified.</p><input type="file" id="file" accept=".json"><label for="profile">Profile JSON</label><textarea id="profile" rows="14" spellcheck="false"></textarea><div class="row"><button id="load" class="secondary">Load saved profile</button><button id="save">Confirm and save profile</button></div></section>
+<section><h2>Application ledger</h2><button id="refresh" class="secondary">Refresh</button><div id="jobs"></div></section><p id="message" role="status">Not connected</p>
+<script src="client.js"></script><script src="options.js"></script></body></html>
